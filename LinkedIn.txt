@@ -1,0 +1,13 @@
+Can an inspection system lose a scratch before its AI model sees the image?
+
+I explored that question with DefectTrace, a reverse-engineering prototype that sends two calibration images through an image resizer. It measures which scratch positions lose contrast and recommends how far to shift the next view.
+
+One example surprised me. In a deliberately sparse sampling test, shifting by two pixels missed exactly the same scratches twice. Shifting by one pixel brought 80 more cases above the contrast threshold. Across the eight standard library paths, the calibrated pair tied a fixed two-pixel shift.
+
+The bigger opportunity was deciding when to skip extra views. Across nine processing paths, the adaptive schedule used 17 views instead of 36 and kept 4,006 of the 4,023 cases that passed a full sweep at a 22% contrast threshold.
+
+This was a controlled synthetic experiment measuring contrast, not factory detection accuracy. My next question is whether this helps on real fabric at a fixed false-alarm rate.
+
+If you work in visual inspection, how do you check what gets lost during resizing?
+
+#ComputerVision #ReverseEngineering #MachineVision #AppliedResearch
