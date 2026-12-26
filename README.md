@@ -31,3 +31,11 @@ At 22% retention, 17 adaptive views across nine equally weighted paths covered 4
 Research prototype by Sundas Malik with AI assistance for implementation, experiments and writing. Independent validation is pending.
 
 Regenerate the offline explorer with `python explorer.py`. The proposed LinkedIn caption is in LinkedIn.txt.
+
+## Privacy when testing your own images
+
+The audit runs locally. The included images are generated calibration patterns and the benchmark rows come from synthetic scenes. No camera credentials or online service are required.
+
+Keep private source frames in `private/` and processed PNGs in `outputs/`. These folders, local environment files and common key files are excluded from ordinary Git staging. Keep customer images and identifying filenames out of issues, pull requests and public screenshots. Use the supplied probes to reproduce a problem.
+
+Check `git diff --cached` before each commit. Ignore rules cannot protect files already tracked or explicitly added with force. The benchmark writes to tracked CSVs in `results/`. Keep private measurements elsewhere.
