@@ -1,0 +1,21 @@
+{
+  "title": "DefectTrace: Scratch Retention Under Unknown Resizing",
+  "creators": [
+    {
+      "name": "Malik, Sundas"
+    }
+  ],
+  "description": "Independent research note on reverse engineering image resizing for visual inspection. Two calibration images characterize how line width, orientation and sampling position affect contrast after 4× downsampling. Across 4,320 synthetic cases from nine processing paths, an adaptive schedule retained 4,006 cases at a 22% contrast threshold versus 4,023 for a full sweep, using 17 versus 36 views. These results measure contrast retention, not detector accuracy or runtime. This deposit contains the research note. The source code and benchmark are available separately at https://github.com/Sundasay2004/DefectTrace/tree/main. The note has not been peer reviewed.",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "computer vision",
+    "visual inspection",
+    "image resampling",
+    "defect detection",
+    "reverse engineering"
+  ],
+  "language": "eng"
+}
